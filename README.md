@@ -14,7 +14,7 @@ equally well.
 ## How it works
 
 The Mertik-Maxitrol controller has an external interface to send commands to.
-Check the PDF files in the Github repo for details. The commands are:
+Check the [PDF files](./GV60%20voor%20Domotica%2006022950.pdf) in the Github repo for details. The commands are:
 
 - **start**: start/ignite the pilot flame
 - **higher**: open the valve further
